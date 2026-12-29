@@ -5,3 +5,4 @@
 input:invalid:not(:placeholder-shown),select:invalid,textarea:invalid:not(:placeholder-shown){border-color:#b42318}
 @media print{header,footer,.actions{display:none}.result{margin:0;max-width:none}.panel{box-shadow:none;border:0}body{background:white}}
 @media print{@page{size:A4;margin:12mm}.result{max-width:none;margin:0;padding:0}.panel{border:0;padding:0}.status{break-inside:avoid}.summary div{break-inside:avoid}.summary{font-size:13px}}
+.success-result{padding-top:4px}.success-result .status{margin:0 0 22px}.success-result .actions{justify-content:flex-end}

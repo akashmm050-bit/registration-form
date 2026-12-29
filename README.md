@@ -7,7 +7,7 @@ BCS504L | HTML, CSS, JavaScript, jQuery and PHP
 3. Open http://localhost/Assignment2/.
 4. Enter sample details and click Register student.
 5. Complete every required field and click Submit registration. The form prevents invalid submissions.
-6. After a valid submission, a success message appears with all submitted details. Use Print / Save PDF to print or save the summary as a PDF.
+6. After a valid submission, a success message appears with all submitted details. Click Download Registration PDF to save the report directly on GitHub Pages or another static host.
 
 Alternatively, if PHP is installed, run php -S localhost:8000 from this folder, then visit http://localhost:8000.
 Opening index.html directly cannot process PHP submissions.
