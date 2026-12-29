@@ -6,7 +6,7 @@ BCS504L | HTML, CSS, JavaScript, jQuery and PHP
 2. Start Apache in the XAMPP Control Panel.
 3. Open http://localhost/Assignment2/.
 4. Enter sample details and click Register student.
-5. PHP validates the form and displays the submitted details.
+5. Complete every required field and click Submit registration. The form prevents invalid submissions.
 
 Alternatively, if PHP is installed, run php -S localhost:8000 from this folder, then visit http://localhost:8000.
 Opening index.html directly cannot process PHP submissions.

@@ -9,7 +9,7 @@ header('Content-Type: text/html; charset=UTF-8');
 
 $labels = [
     'name'=>'Full name', 'dob'=>'Date of birth', 'email'=>'Email address',
-    'phone'=>'Phone number', 'gender'=>'Gender', 'city'=>'City', 'usn'=>'USN',
+    'phone'=>'Mobile number', 'gender'=>'Gender', 'city'=>'City', 'usn'=>'USN',
     'college'=>'College name', 'department'=>'Department', 'semester'=>'Semester',
     'address'=>'Address'
 ];

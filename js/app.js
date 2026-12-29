@@ -1,5 +1,7 @@
 $(function () {
     const form = document.getElementById("registration");
+    if (!form) return;
+
     // JavaScript: disallow a future date of birth.
     const now = new Date();
     const today = now.getFullYear() + "-" + String(now.getMonth()+1).padStart(2,"0") + "-" + String(now.getDate()).padStart(2,"0");
@@ -7,6 +9,16 @@ $(function () {
     // jQuery: format phone and USN while the user types.
     $("#phone").on("input", function () { this.value = this.value.replace(/[^0-9]/g, "").slice(0, 10); });
     $("#usn").on("input", function () { this.value = this.value.toUpperCase().replace(/[^A-Z0-9]/g,"").slice(0,10); });
+
+    $(form).on("submit", function (event) {
+        if (!form.checkValidity()) {
+            event.preventDefault();
+            form.reportValidity();
+            const invalidField = form.querySelector(":invalid");
+            if (invalidField) invalidField.focus();
+        }
+    });
+
     function updateProgress() {
         const fields = form.querySelectorAll("[required]");
         const done = Array.from(fields).filter(field => field.value.trim() && field.checkValidity()).length;
