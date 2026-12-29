@@ -43,7 +43,7 @@ if ($errors) http_response_code(422);
 function e($value) { return htmlspecialchars($value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8'); }
 ?>
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Registration summary</title><link rel="stylesheet" href="css/style.css"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Registration summary</title><link rel="stylesheet" href="css/style.css"><script defer src="js/app.js"></script></head>
 <body><header><div class="brand"><span class="mark">S</span> Student Portal</div><a href="index.html" class="button secondary">New form</a></header>
 <main class="result"><div class="panel">
 <?php if ($errors): ?>
@@ -51,12 +51,12 @@ function e($value) { return htmlspecialchars($value, ENT_QUOTES | ENT_SUBSTITUTE
 <div class="error" role="alert"><ul><?php foreach ($errors as $error): ?><li><?= e($error) ?></li><?php endforeach; ?></ul></div>
 <a class="button primary" href="index.html">Return to form</a>
 <?php else: ?>
-<div class="status"><div class="check">✓</div><div><h2>Registration successful</h2><p>Your submitted information is shown below.</p></div></div>
+<div class="status" role="status" aria-live="polite"><div class="check" aria-hidden="true">✓</div><div><h2>Your registration is filled successfully.</h2><p>Your submitted information is shown below.</p></div></div>
 <dl class="summary">
 <?php foreach ($labels as $key=>$label): ?>
 <div><dt><?= e($label) ?></dt><dd><?= e($data[$key]) ?></dd></div>
 <?php endforeach; ?>
 </dl>
-<div class="actions"><a class="button secondary" href="index.html">New registration</a><button type="button" class="primary" onclick="window.print()">Print / Save PDF</button></div>
+<div class="actions"><a class="button secondary" href="index.html">New registration</a><button type="button" id="printRegistration" class="primary">Print / Save PDF</button></div>
 <?php endif; ?>
 </div></main><footer>Web Technology Lab · BCS504L</footer></body></html>

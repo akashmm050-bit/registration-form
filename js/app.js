@@ -1,4 +1,11 @@
 $(function () {
+    const printButton = document.getElementById("printRegistration");
+    if (printButton) {
+        printButton.addEventListener("click", function () {
+            window.print();
+        });
+    }
+
     const form = document.getElementById("registration");
     if (!form) return;
 
